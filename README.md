@@ -2,7 +2,7 @@
 
 Code and result tables for:
 
-> Xu Z, Cheng J, Chen X, Luo J, Guo X, Zhu X. *The synovial stroma carries little of the polygenic risk of rheumatoid arthritis: implications for genetics-led drug discovery.* Manuscript submitted to *Rheumatology* (2026).
+> Xu Z, Cheng J, Chen X, Luo J, Guo X, Zhu X. *The synovial stroma carries little of the polygenic risk of rheumatoid arthritis: implications for genetics-led drug discovery.* Reproducible code and result tables (2026).
 
 The study maps RA genome-wide association signals onto synovial cell states of two single-cell atlases. It partitions RA heritability across single-nucleus chromatin of RA synovium and across chromatin of cultured fibroblast-like synoviocytes (FLS), using height, OA and Dupuytren's contracture as stromal positive controls. It then relates the genetic map to 492 synovial biopsies and to approved drug targets. All inputs are public data.
 
